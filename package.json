@@ -6,7 +6,7 @@
   "scripts": {
     "version": "npm run build-readme && git add index.js readme.md",
     "test": "mocha",
-    "build-readme": "node tools/make.js"
+    "build-readme": "node init && node tools/make.js"
   },
   "repository": {
     "type": "git",
